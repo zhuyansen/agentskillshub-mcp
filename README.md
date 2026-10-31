@@ -35,6 +35,7 @@ Your agent sees the **security grade** and **estimated token cost** of a skill *
 | **`search_skills`** | Find skills by natural-language query + filters (`category`, `platform`, `min_stars`, `min_quality`, `verified_only`, `max_security_risk`, `limit`). Returns each result's `security_grade` and `estimated_tokens`. |
 | **`audit_skill`** | Free basic trust check for an `owner/repo`: security grade, plain-English verdict, quality score. |
 | **`get_skill_install`** | Install commands for a runtime + a "check before you install" safety line. Returns instructions; it does **not** run anything. |
+| **`pro_search`** | Pro members (`ASH_PRO_KEY`): matches the full README text, up to 200 results, filters `category` and `min_security`. Each search has a time limit: `incomplete_results: true` means it stopped there and returned only the most-starred matches it found, with a `note` on how to narrow it; stopping before any match returns `error: "search_incomplete"` with a `hint`. |
 
 ### Example
 
@@ -68,6 +69,7 @@ We security-graded the whole catalog and wrote up what we found: **[We security-
 |---|---|
 | `AGENTSKILLSHUB_BASE` | `https://agentskillshub.top` |
 | `AGENTSKILLSHUB_CACHE` | `~/.cache/agentskillshub` (shared with the `ash` CLI) |
+| `ASH_PRO_KEY` | unset — Pro member key for `pro_search` (get one at <https://agentskillshub.top/pro/>) |
 
 ## Related
 
