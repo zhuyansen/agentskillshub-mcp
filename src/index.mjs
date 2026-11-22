@@ -3,7 +3,7 @@
  * @agentskillshub/mcp — MCP server for AgentSkillsHub.
  *
  * Puts skill discovery + a pre-install trust signal INSIDE the agent workflow:
- * an agent (Claude Code / Cursor / Cline / Cherry Studio) can search 280K+
+ * an agent (Claude Code / Cursor / Cline / Cherry Studio) can search the
  * open-source skills & MCP servers, get a free basic security audit, and fetch
  * install commands — without leaving the terminal.
  *
@@ -96,7 +96,7 @@ const server = new McpServer(
   {
     instructions:
       "Search, audit, and install open-source AI agent skills & MCP servers from AgentSkillsHub " +
-      "(agentskillshub.top) — a directory of 280K+ skills, 140K+ of them security-graded. " +
+      "(agentskillshub.top) — a security-graded directory of open-source skills, refreshed every 8 hours. " +
       "Call search_skills to discover, audit_skill before trusting a skill, and get_skill_install for " +
       "install commands. Security grades: safe/caution/unsafe/reject, or 'unknown' = never audited (a " +
       "black box — not 'probably fine').",
@@ -106,8 +106,8 @@ const server = new McpServer(
 // ─── search_skills ───────────────────────────────────────────────────────────
 server.tool(
   "search_skills",
-  "Find open-source AI agent skills & MCP servers in the AgentSkillsHub catalog (280K+ indexed, " +
-    "quality subset stars>=5). Natural-language query plus optional filters. Each result includes a " +
+  "Find open-source AI agent skills & MCP servers in the AgentSkillsHub catalog (quality " +
+    "subset: stars>=5). Natural-language query plus optional filters. Each result includes a " +
     "security_grade and estimated_tokens so you can weigh safety and context-cost BEFORE selecting one.",
   {
     query: z.string().describe("Natural-language or keyword query, e.g. 'scrape a website', 'postgres', '去 AI 味'."),
