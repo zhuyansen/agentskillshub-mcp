@@ -3,7 +3,7 @@
  * @agentskillshub/mcp — MCP server for AgentSkillsHub.
  *
  * Puts skill discovery + a pre-install trust signal INSIDE the agent workflow:
- * an agent (Claude Code / Cursor / Cline / Cherry Studio) can search 100K+
+ * an agent (Claude Code / Cursor / Cline / Cherry Studio) can search 280K+
  * open-source skills & MCP servers, get a free basic security audit, and fetch
  * install commands — without leaving the terminal.
  *
@@ -21,7 +21,7 @@ import { z } from "zod";
 
 import { loadIndex, search, auditBasic, installInfo, BASE } from "./catalog.mjs";
 
-const VERSION = "0.3.0";
+const VERSION = "0.3.1";
 
 // Index management: the FIRST call awaits a load; every call after returns the
 // in-memory copy INSTANTLY and kicks off a background refresh if one isn't
@@ -96,7 +96,7 @@ const server = new McpServer(
   {
     instructions:
       "Search, audit, and install open-source AI agent skills & MCP servers from AgentSkillsHub " +
-      "(agentskillshub.top) — a directory of 100K+ skills, each security-graded and quality-scored. " +
+      "(agentskillshub.top) — a directory of 280K+ skills, 140K+ of them security-graded. " +
       "Call search_skills to discover, audit_skill before trusting a skill, and get_skill_install for " +
       "install commands. Security grades: safe/caution/unsafe/reject, or 'unknown' = never audited (a " +
       "black box — not 'probably fine').",
@@ -106,7 +106,7 @@ const server = new McpServer(
 // ─── search_skills ───────────────────────────────────────────────────────────
 server.tool(
   "search_skills",
-  "Find open-source AI agent skills & MCP servers in the AgentSkillsHub catalog (100K+ indexed, " +
+  "Find open-source AI agent skills & MCP servers in the AgentSkillsHub catalog (280K+ indexed, " +
     "quality subset stars>=5). Natural-language query plus optional filters. Each result includes a " +
     "security_grade and estimated_tokens so you can weigh safety and context-cost BEFORE selecting one.",
   {
@@ -180,7 +180,7 @@ server.tool(
 // ─── pro_search (member-only, README-depth) ──────────────────────────────────
 server.tool(
   "pro_search",
-  "Pro members only: deep search that matches the FULL README text of 130K+ skills (not just " +
+  "Pro members only: deep search that matches the FULL README text of the indexed catalog (not just " +
     "name/description/tags), returns up to 200 results, with category + security-grade filters. " +
     "Requires a member key in the ASH_PRO_KEY environment variable (get one at " + BASE + "/pro/). " +
     "Without a key this returns an upgrade note — use search_skills for free catalog search. " +

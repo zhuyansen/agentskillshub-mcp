@@ -1,11 +1,11 @@
 ---
 name: agent-skills-hub
-description: Search 130,000+ open-source agent skills and MCP servers with security grades (SAFE/CAUTION/UNSAFE) and quality scores checked before install. Use when the user wants to find, vet, compare, or install an agent skill or MCP server.
+description: Search 280,000+ open-source agent skills and MCP servers with security grades (SAFE/CAUTION/UNSAFE) and quality scores checked before install. Use when the user wants to find, vet, compare, or install an agent skill or MCP server.
 ---
 
 # Agent Skills Hub
 
-Search a security-graded index of 130,000+ open-source AI agent skills and MCP servers, refreshed every 8 hours from GitHub.
+Search an index of 280,000+ open-source AI agent skills and MCP servers (140,000+ security-graded), refreshed every 8 hours from GitHub.
 
 ## When to use this skill
 
