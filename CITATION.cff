@@ -1,0 +1,34 @@
+# Machine-readable citation (https://citation-file-format.github.io). GitHub shows it as "Cite this repository".
+# No catalog sizes, versions or dates here on purpose: they change, and this file should stay true without edits.
+cff-version: 1.2.0
+message: "If you use this MCP server, please cite it as below."
+type: software
+title: "AgentSkillsHub MCP server (@agentskillshub/mcp)"
+abstract: >-
+  MCP server that lets an agent search, audit and install open-source AI agent skills and MCP servers,
+  with the security grade from Agent Skills Hub (https://agentskillshub.top) checked before install.
+authors:
+  - family-names: Zhu
+    given-names: Jason
+    alias: "祝彦森"
+    orcid: "https://orcid.org/0009-0000-2894-6285"
+    affiliation: "GoSailGlobal LLC"
+    website: "https://jasonzhu.ai/en"
+url: "https://www.npmjs.com/package/@agentskillshub/mcp"
+repository-code: "https://github.com/zhuyansen/agentskillshub-mcp"
+license: MIT
+keywords:
+  - Model Context Protocol
+  - AI agent skills
+  - software supply chain security
+references:
+  - type: data
+    title: "AI Agent Skills Security Grades (130K)"
+    authors:
+      - family-names: Zhu
+        given-names: Jason
+        orcid: "https://orcid.org/0009-0000-2894-6285"
+    doi: 10.5281/zenodo.21292799
+    year: 2026
+    publisher:
+      name: Zenodo
