@@ -126,6 +126,14 @@ try {
   const empty = await pro.callTool("pro_search", { query: "empty", category: "claude-skill", min_security: "safe" });
   assert(empty.error === "search_incomplete" && /time limit/.test(empty.hint), `pro_search, hit it with no rows → search_incomplete: "${empty.hint}"`);
 
+  // The Gemini CLI gallery reads gemini-extension.json from the repo root.
+  const { readFileSync } = await import("node:fs");
+  const read = (name) => JSON.parse(readFileSync(new URL(`../${name}`, import.meta.url), "utf8"));
+  const ext = read("gemini-extension.json");
+  const run = ext.mcpServers?.agentskillshub;
+  assert(ext.version === read("package.json").version, `gemini-extension.json version matches package.json: ${ext.version}`);
+  assert(run?.command === "npx" && run.args?.at(-1) === read("package.json").name, "gemini-extension.json starts the published package");
+
   console.log("\n✅ all smoke checks passed");
   stopAll();
   process.exit(0);

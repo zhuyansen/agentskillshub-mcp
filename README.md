@@ -16,6 +16,12 @@ Search, audit, and install open-source **AI agent skills & MCP servers** from in
 }
 ```
 
+Gemini CLI users can install it as an extension instead:
+
+```bash
+gemini extensions install https://github.com/zhuyansen/agentskillshub-mcp
+```
+
 That's it — no API key, no signup. The server downloads a static catalog index once (~1.7 MB, cached locally) and does all searching **locally**, so it's fast, works offline after the first run, and puts **zero load** on the Hub backend.
 
 ## Why an MCP server
