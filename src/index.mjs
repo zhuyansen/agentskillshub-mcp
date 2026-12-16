@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * @agentskillshub/mcp — MCP server for AgentSkillsHub.
+ * @agentskillshub/mcp — MCP server for Agent Skills Hub.
  *
  * Puts skill discovery + a pre-install trust signal INSIDE the agent workflow:
  * an agent (Claude Code / Cursor / Cline / Cherry Studio) can search the
@@ -21,7 +21,7 @@ import { z } from "zod";
 
 import { loadIndex, search, auditBasic, installInfo, BASE } from "./catalog.mjs";
 
-const VERSION = "0.3.1";
+const VERSION = "0.3.2";
 
 // Index management: the FIRST call awaits a load; every call after returns the
 // in-memory copy INSTANTLY and kicks off a background refresh if one isn't
@@ -95,7 +95,7 @@ const server = new McpServer(
   { name: "agentskillshub", version: VERSION },
   {
     instructions:
-      "Search, audit, and install open-source AI agent skills & MCP servers from AgentSkillsHub " +
+      "Search, audit, and install open-source AI agent skills & MCP servers from Agent Skills Hub " +
       "(agentskillshub.top) — a security-graded directory of open-source skills, refreshed every 8 hours. " +
       "Call search_skills to discover, audit_skill before trusting a skill, and get_skill_install for " +
       "install commands. Security grades: safe/caution/unsafe/reject, or 'unknown' = never audited (a " +
@@ -106,7 +106,7 @@ const server = new McpServer(
 // ─── search_skills ───────────────────────────────────────────────────────────
 server.tool(
   "search_skills",
-  "Find open-source AI agent skills & MCP servers in the AgentSkillsHub catalog (quality " +
+  "Find open-source AI agent skills & MCP servers in the Agent Skills Hub catalog (quality " +
     "subset: stars>=5). Natural-language query plus optional filters. Each result includes a " +
     "security_grade and estimated_tokens so you can weigh safety and context-cost BEFORE selecting one.",
   {

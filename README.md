@@ -1,8 +1,8 @@
-# AgentSkillsHub MCP Server
+# Agent Skills Hub MCP Server
 
 **[🌐 Website](https://agentskillshub.top)** · **[🔎 Browse Skills](https://agentskillshub.top)** · **[🛡️ Security Report](https://agentskillshub.top/blog/securing-117k-ai-skills/)** · **[🏢 Enterprise](https://agentskillshub.top/enterprise/)**
 
-Search, audit, and install open-source **AI agent skills & MCP servers** from inside your agent — Claude Code, Cursor, Cline, Cherry Studio, or any MCP client. Every result is **security-graded** and **quality-scored** by [AgentSkillsHub](https://agentskillshub.top), a directory of 250K+ skills. The trust signal comes *before* you install.
+Search, audit, and install open-source **AI agent skills & MCP servers** from inside your agent — Claude Code, Cursor, Cline, Cherry Studio, or any MCP client. Every result is **security-graded** and **quality-scored** by [Agent Skills Hub](https://agentskillshub.top), a directory of 250K+ skills. The trust signal comes *before* you install.
 
 ```jsonc
 // add to your MCP client config
@@ -81,4 +81,4 @@ We security-graded the whole catalog and wrote up what we found: **[We security-
 
 - **CLI:** [`@agentskillshub/cli`](https://www.npmjs.com/package/@agentskillshub/cli) — the same search/audit/install from your terminal (`npx @agentskillshub/cli search "…"`).
 
-MIT © AgentSkillsHub
+MIT © Agent Skills Hub

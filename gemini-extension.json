@@ -1,6 +1,6 @@
 {
   "name": "agentskillshub",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Search, audit and install open-source AI agent skills and MCP servers. Every result carries a security grade you can check before installing.",
   "mcpServers": {
     "agentskillshub": {

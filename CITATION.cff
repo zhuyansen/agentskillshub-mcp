@@ -3,7 +3,7 @@
 cff-version: 1.2.0
 message: "If you use this MCP server, please cite it as below."
 type: software
-title: "AgentSkillsHub MCP server (@agentskillshub/mcp)"
+title: "Agent Skills Hub MCP server (@agentskillshub/mcp)"
 abstract: >-
   MCP server that lets an agent search, audit and install open-source AI agent skills and MCP servers,
   with the security grade from Agent Skills Hub (https://agentskillshub.top) checked before install.
