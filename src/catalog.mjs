@@ -1,5 +1,5 @@
 /**
- * catalog.mjs — shared data access for the AgentSkillsHub MCP server.
+ * catalog.mjs — shared data access for the Agent Skills Hub MCP server.
  *
  * Reuses the exact same static CDN index the `ash` CLI downloads: a single
  * gzipped file (~1.7MB) cached locally, refreshed with a cheap 77B probe. All

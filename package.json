@@ -1,7 +1,7 @@
 {
   "name": "@agentskillshub/mcp",
-  "version": "0.3.1",
-  "description": "MCP server for AgentSkillsHub — search, audit, and install open-source AI agent skills & MCP servers from inside your agent. Security-graded, quality-scored. Zero backend load.",
+  "version": "0.3.2",
+  "description": "MCP server for Agent Skills Hub — search, audit, and install open-source AI agent skills & MCP servers from inside your agent. Security-graded, quality-scored. Zero backend load.",
   "type": "module",
   "bin": {
     "agentskillshub-mcp": "src/index.mjs"
@@ -20,7 +20,7 @@
     "start": "node src/index.mjs",
     "test": "node test/smoke.mjs"
   },
-  "author": "Jason Zhu (AgentSkillsHub)",
+  "author": "Jason Zhu (Agent Skills Hub)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/zhuyansen/agentskillshub-mcp.git"

@@ -1,12 +1,12 @@
 {
   "manifest_version": "0.2",
   "name": "agentskillshub",
-  "display_name": "AgentSkillsHub",
-  "version": "0.3.1",
+  "display_name": "Agent Skills Hub",
+  "version": "0.3.2",
   "description": "Search, audit, and install 250K+ AI agent skills & MCP servers \u2014 every result carries a security grade checked BEFORE installing.",
   "long_description": "Skill discovery with a trust signal built in. Search a catalog of 250K+ open-source AI agent skills & MCP servers (quality subset 50K+), get a free basic security audit (SAFE/CAUTION/UNSAFE/REJECT/UNAUDITED + red flags), and fetch install commands. All lookups run against a static CDN index cached locally \u2014 fast, offline-capable, zero backend load.",
   "author": {
-    "name": "Jason Zhu (AgentSkillsHub)",
+    "name": "Jason Zhu (Agent Skills Hub)",
     "url": "https://agentskillshub.top"
   },
   "homepage": "https://agentskillshub.top",
